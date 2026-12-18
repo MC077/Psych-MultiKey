@@ -327,6 +327,14 @@ function generateStaticArrows(player:Int) {
                 babyArrow.rgbShader.r = 0xFF0033FF;
                 babyArrow.rgbShader.g = 0xFFF2F4FF;
                 babyArrow.rgbShader.b = 0xFF000066;
+            case 9:
+                babyArrow.animation.add('static', [9], 12, true);
+                babyArrow.animation.add('confirm', [19, 29], 12, false);
+                babyArrow.animation.add('pressed', [39, 49], 24, false);
+
+                babyArrow.rgbShader.r = 0xFF0033FF;
+                babyArrow.rgbShader.g = 0xFFF2F4FF;
+                babyArrow.rgbShader.b = 0xFF000066;
         }
         babyArrow.noteData = i;
         babyArrow.rgbShader.enabled = !PlayState.SONG.disableNoteRGB;
@@ -367,9 +375,9 @@ function goodNoteHit(note:Note) {
         case 2:
             anim = anim + singDirections[2];
         case 3:
-            anim = anim + singDirections[3];
-        case 4:
             anim = anim + singDirections[2];
+        case 4:
+            anim = anim + singDirections[3];
         case 5:
             anim = anim + singDirections[0];
         case 6:
@@ -377,6 +385,8 @@ function goodNoteHit(note:Note) {
         case 7:
             anim = anim + singDirections[2];
         case 8:
+            anim = anim + singDirections[2];
+        case 9:
             anim = anim + singDirections[3];
     }
 
@@ -395,9 +405,9 @@ function noteMiss(note:Note) {
         case 2:
             anim = anim + singDirections[2] + 'miss';
         case 3:
-            anim = anim + singDirections[3] + 'miss';
+            anim = anim + singDirections[2] + 'miss';
         case 4:
-            anim = anim + singDirections[2];
+            anim = anim + singDirections[3] + 'miss';
         case 5:
             anim = anim + singDirections[0] + 'miss';
         case 6:
@@ -405,6 +415,8 @@ function noteMiss(note:Note) {
         case 7:
             anim = anim + singDirections[2] + 'miss';
         case 8:
+            anim = anim + singDirections[2] + 'miss';
+        case 9:
             anim = anim + singDirections[3] + 'miss';
     }
     
@@ -423,9 +435,9 @@ function opponentNoteHit(note:Note) {
         case 2:
             anim = anim + singDirections[2];
         case 3:
-            anim = anim + singDirections[3];
-        case 4:
             anim = anim + singDirections[2];
+        case 4:
+            anim = anim + singDirections[3];
         case 5:
             anim = anim + singDirections[0];
         case 6:
@@ -433,6 +445,8 @@ function opponentNoteHit(note:Note) {
         case 7:
             anim = anim + singDirections[2];
         case 8:
+            anim = anim + singDirections[2];
+        case 9:
             anim = anim + singDirections[3];
     }
 
