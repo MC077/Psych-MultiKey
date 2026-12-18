@@ -44,12 +44,12 @@
 	<SubTexture name="purple hold end0000" x="1462" y="589" width="146" height="75"/>
 	<SubTexture name="purple hold piece0000" x="1312" y="589" width="146" height="76"/>
 	<SubTexture name="red0000" x="1013" y="424" width="161" height="145"/>
+	<SubTexture name="red hold end0000" x="1462" y="589" width="146" height="75"/>
+	<SubTexture name="red hold piece0000" x="1312" y="589" width="146" height="76"/>
 	<SubTexture name="right confirm0000" x="1378" y="212" width="226" height="208" frameX="-3" frameY="-4" frameWidth="232" frameHeight="216"/>
 	<SubTexture name="right confirm0001" x="1608" y="212" width="226" height="208" frameX="-3" frameY="-4" frameWidth="232" frameHeight="216"/>
 	<SubTexture name="right confirm0002" x="472" y="0" width="232" height="216"/>
 	<SubTexture name="right confirm0003" x="472" y="0" width="232" height="216"/>
-	<SubTexture name="right hold end0000" x="1462" y="589" width="146" height="75"/>
-	<SubTexture name="right hold piece0000" x="1312" y="589" width="146" height="76"/>
 	<SubTexture name="right press0000" x="748" y="534" width="147" height="133" frameX="-2" frameY="-3" frameWidth="153" frameHeight="139"/>
 	<SubTexture name="right press0001" x="748" y="534" width="147" height="133" frameX="-2" frameY="-3" frameWidth="153" frameHeight="139"/>
 	<SubTexture name="right press0002" x="0" y="450" width="153" height="139"/>
