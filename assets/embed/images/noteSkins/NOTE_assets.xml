@@ -1,0 +1,109 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="NOTE_assets-multi.png">
+	<!-- Created with Adobe Animate version 22.0.5.191 -->
+	<!-- MC07 is awesome and cool. -->
+	<SubTexture name="arrowDOWN 10000" x="1726" y="0" width="157" height="157" rotated="false"/>
+	<SubTexture name="arrowDOWN 20000" x="1887" y="0" width="157" height="157" rotated="false"/>
+	<SubTexture name="arrowLEFT 10000" x="0" y="161" width="157" height="157" rotated="false"/>
+	<SubTexture name="arrowLEFT 20000" x="161" y="161" width="157" height="157" rotated="false"/>
+	<SubTexture name="arrowRIGHT 10000" x="322" y="161" width="157" height="157" rotated="false"/>
+	<SubTexture name="arrowRIGHT 20000" x="483" y="161" width="157" height="157" rotated="false"/>
+	<SubTexture name="arrowSPACE 10000" x="644" y="161" width="157" height="157" rotated="false"/>
+	<SubTexture name="arrowSPACE 20000" x="805" y="161" width="157" height="157" rotated="false"/>
+	<SubTexture name="arrowUP 10000" x="966" y="161" width="157" height="157" rotated="false"/>
+	<SubTexture name="arrowUP 20000" x="1127" y="161" width="157" height="157" rotated="false"/>
+	<SubTexture name="down 10000" x="0" y="0" width="157" height="157" rotated="false"/>
+	<SubTexture name="down 20000" x="161" y="0" width="157" height="157" rotated="false"/>
+	<SubTexture name="down confirm 10000" x="1288" y="161" width="256" height="256" rotated="false"/>
+	<SubTexture name="down confirm 10001" x="1548" y="161" width="256" height="256" rotated="false"/>
+	<SubTexture name="down confirm 10002" x="0" y="421" width="256" height="256" rotated="false"/>
+	<SubTexture name="down confirm 10003" x="0" y="421" width="256" height="256" rotated="false"/>
+	<SubTexture name="down confirm 20000" x="260" y="421" width="256" height="256" rotated="false"/>
+	<SubTexture name="down confirm 20001" x="520" y="421" width="256" height="256" rotated="false"/>
+	<SubTexture name="down confirm 20002" x="780" y="421" width="256" height="256" rotated="false"/>
+	<SubTexture name="down confirm 20003" x="780" y="421" width="256" height="256" rotated="false"/>
+	<SubTexture name="down press 10000" x="1040" y="421" width="157" height="157" rotated="false"/>
+	<SubTexture name="down press 10001" x="1040" y="421" width="157" height="157" rotated="false"/>
+	<SubTexture name="down press 10002" x="1201" y="421" width="157" height="157" rotated="false"/>
+	<SubTexture name="down press 10003" x="1201" y="421" width="157" height="157" rotated="false"/>
+	<SubTexture name="down press 20000" x="1362" y="421" width="157" height="157" rotated="false"/>
+	<SubTexture name="down press 20001" x="1362" y="421" width="157" height="157" rotated="false"/>
+	<SubTexture name="down press 20002" x="1523" y="421" width="157" height="157" rotated="false"/>
+	<SubTexture name="down press 20003" x="1523" y="421" width="157" height="157" rotated="false"/>
+	<SubTexture name="hold 10000" x="322" y="0" width="54" height="43" rotated="false"/>
+	<SubTexture name="hold 20000" x="322" y="0" width="54" height="43" rotated="false"/>
+	<SubTexture name="hold end 10000" x="380" y="0" width="54" height="22" rotated="false"/>
+	<SubTexture name="hold end 20000" x="380" y="0" width="54" height="22" rotated="false"/>
+	<SubTexture name="left 10000" x="438" y="0" width="157" height="157" rotated="false"/>
+	<SubTexture name="left 20000" x="599" y="0" width="157" height="157" rotated="false"/>
+	<SubTexture name="left confirm 10000" x="1684" y="421" width="256" height="256" rotated="false"/>
+	<SubTexture name="left confirm 10001" x="0" y="681" width="256" height="256" rotated="false"/>
+	<SubTexture name="left confirm 10002" x="260" y="681" width="256" height="256" rotated="false"/>
+	<SubTexture name="left confirm 10003" x="260" y="681" width="256" height="256" rotated="false"/>
+	<SubTexture name="left confirm 20000" x="520" y="681" width="256" height="256" rotated="false"/>
+	<SubTexture name="left confirm 20001" x="780" y="681" width="256" height="256" rotated="false"/>
+	<SubTexture name="left confirm 20002" x="1040" y="681" width="256" height="256" rotated="false"/>
+	<SubTexture name="left confirm 20003" x="1040" y="681" width="256" height="256" rotated="false"/>
+	<SubTexture name="left press 10000" x="1300" y="681" width="157" height="157" rotated="false"/>
+	<SubTexture name="left press 10001" x="1300" y="681" width="157" height="157" rotated="false"/>
+	<SubTexture name="left press 10002" x="1461" y="681" width="157" height="157" rotated="false"/>
+	<SubTexture name="left press 10003" x="1461" y="681" width="157" height="157" rotated="false"/>
+	<SubTexture name="left press 20000" x="1622" y="681" width="157" height="157" rotated="false"/>
+	<SubTexture name="left press 20001" x="1622" y="681" width="157" height="157" rotated="false"/>
+	<SubTexture name="left press 20002" x="1783" y="681" width="157" height="157" rotated="false"/>
+	<SubTexture name="left press 20003" x="1783" y="681" width="157" height="157" rotated="false"/>
+	<SubTexture name="middle 10000" x="760" y="0" width="157" height="157" rotated="false"/>
+	<SubTexture name="middle 20000" x="921" y="0" width="157" height="157" rotated="false"/>
+	<SubTexture name="middle confirm 10000" x="0" y="941" width="256" height="256" rotated="false"/>
+	<SubTexture name="middle confirm 10001" x="260" y="941" width="256" height="256" rotated="false"/>
+	<SubTexture name="middle confirm 10002" x="520" y="941" width="256" height="256" rotated="false"/>
+	<SubTexture name="middle confirm 10003" x="520" y="941" width="256" height="256" rotated="false"/>
+	<SubTexture name="middle confirm 20000" x="780" y="941" width="256" height="256" rotated="false"/>
+	<SubTexture name="middle confirm 20001" x="1040" y="941" width="256" height="256" rotated="false"/>
+	<SubTexture name="middle confirm 20002" x="1300" y="941" width="256" height="256" rotated="false"/>
+	<SubTexture name="middle confirm 20003" x="1300" y="941" width="256" height="256" rotated="false"/>
+	<SubTexture name="middle press 10000" x="1560" y="941" width="157" height="157" rotated="false"/>
+	<SubTexture name="middle press 10001" x="1560" y="941" width="157" height="157" rotated="false"/>
+	<SubTexture name="middle press 10002" x="1721" y="941" width="157" height="157" rotated="false"/>
+	<SubTexture name="middle press 10003" x="1721" y="941" width="157" height="157" rotated="false"/>
+	<SubTexture name="middle press 20000" x="1882" y="941" width="157" height="157" rotated="false"/>
+	<SubTexture name="middle press 20001" x="1882" y="941" width="157" height="157" rotated="false"/>
+	<SubTexture name="middle press 20002" x="0" y="1201" width="157" height="157" rotated="false"/>
+	<SubTexture name="middle press 20003" x="0" y="1201" width="157" height="157" rotated="false"/>
+	<SubTexture name="right 10000" x="1082" y="0" width="157" height="157" rotated="false"/>
+	<SubTexture name="right 20000" x="1243" y="0" width="157" height="157" rotated="false"/>
+	<SubTexture name="right confirm 10000" x="161" y="1201" width="256" height="256" rotated="false"/>
+	<SubTexture name="right confirm 10001" x="421" y="1201" width="256" height="256" rotated="false"/>
+	<SubTexture name="right confirm 10002" x="681" y="1201" width="256" height="256" rotated="false"/>
+	<SubTexture name="right confirm 10003" x="681" y="1201" width="256" height="256" rotated="false"/>
+	<SubTexture name="right confirm 20000" x="941" y="1201" width="256" height="256" rotated="false"/>
+	<SubTexture name="right confirm 20001" x="1201" y="1201" width="256" height="256" rotated="false"/>
+	<SubTexture name="right confirm 20002" x="1461" y="1201" width="256" height="256" rotated="false"/>
+	<SubTexture name="right confirm 20003" x="1461" y="1201" width="256" height="256" rotated="false"/>
+	<SubTexture name="right press 10000" x="1721" y="1201" width="157" height="157" rotated="false"/>
+	<SubTexture name="right press 10001" x="1721" y="1201" width="157" height="157" rotated="false"/>
+	<SubTexture name="right press 10002" x="1882" y="1201" width="157" height="157" rotated="false"/>
+	<SubTexture name="right press 10003" x="1882" y="1201" width="157" height="157" rotated="false"/>
+	<SubTexture name="right press 20000" x="0" y="1461" width="157" height="157" rotated="false"/>
+	<SubTexture name="right press 20001" x="0" y="1461" width="157" height="157" rotated="false"/>
+	<SubTexture name="right press 20002" x="161" y="1461" width="157" height="157" rotated="false"/>
+	<SubTexture name="right press 20003" x="161" y="1461" width="157" height="157" rotated="false"/>
+	<SubTexture name="up 10000" x="1404" y="0" width="157" height="157" rotated="false"/>
+	<SubTexture name="up 20000" x="1565" y="0" width="157" height="157" rotated="false"/>
+	<SubTexture name="up confirm 10000" x="322" y="1461" width="256" height="256" rotated="false"/>
+	<SubTexture name="up confirm 10001" x="582" y="1461" width="256" height="256" rotated="false"/>
+	<SubTexture name="up confirm 10002" x="842" y="1461" width="256" height="256" rotated="false"/>
+	<SubTexture name="up confirm 10003" x="842" y="1461" width="256" height="256" rotated="false"/>
+	<SubTexture name="up confirm 20000" x="1102" y="1461" width="256" height="256" rotated="false"/>
+	<SubTexture name="up confirm 20001" x="1362" y="1461" width="256" height="256" rotated="false"/>
+	<SubTexture name="up confirm 20002" x="1622" y="1461" width="256" height="256" rotated="false"/>
+	<SubTexture name="up confirm 20003" x="1622" y="1461" width="256" height="256" rotated="false"/>
+	<SubTexture name="up press 10000" x="1882" y="1461" width="157" height="157" rotated="false"/>
+	<SubTexture name="up press 10001" x="1882" y="1461" width="157" height="157" rotated="false"/>
+	<SubTexture name="up press 10002" x="0" y="1721" width="157" height="157" rotated="false"/>
+	<SubTexture name="up press 10003" x="0" y="1721" width="157" height="157" rotated="false"/>
+	<SubTexture name="up press 20000" x="161" y="1721" width="157" height="157" rotated="false"/>
+	<SubTexture name="up press 20001" x="161" y="1721" width="157" height="157" rotated="false"/>
+	<SubTexture name="up press 20002" x="322" y="1721" width="157" height="157" rotated="false"/>
+	<SubTexture name="up press 20003" x="322" y="1721" width="157" height="157" rotated="false"/>
+</TextureAtlas>
